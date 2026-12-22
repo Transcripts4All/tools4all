@@ -73,6 +73,12 @@ As the name suggests, this is a great subtitle editor to quickly and easily put 
 **Subtite Edit**  
 https://github.com/SubtitleEdit/subtitleedit/releases
 
+# TranscribeFile
+This is not FOSS, but it is free and needs no account or install. It runs the Whisper model right inside your web browser, so the audio or video file is processed on your own machine and never uploaded, which matters when you are handling confidential recordings. You get a first-draft transcript with timestamps, then a built-in subtitle editor where you can fix wording, split or merge lines and adjust timings while the media plays. It exports TXT, DOCX, SRT and VTT, and it can also open existing SRT, VTT or SBV files for editing or converting. A machine with WebGPU support is much faster; without it, the model falls back to running on the CPU.
+
+**TranscribeFile**  
+https://transcribefile.com/subtitle-editor/
+
 # VLC
 You probably already know what VLC is, but I am just including it here for completeness since it can easily be part of any AV workflow. You can also pipe FFmpeg directly into VLC just like FFplay and it can serve as a more robust replacement.
 
